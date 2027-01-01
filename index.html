@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07130a">
+  <meta name="description" content="Mahakal Vadapav – Mumbaiya style vadapav, fresh snacks and refreshing drinks. Explore our menu and prices.">
+  <title>श्री महाकाल वड़ापाव | Mahakal Vadapav</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/images/mahakal-mark.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="topline"><span>✦</span> FRESH • CRISPY • HYGIENIC <span>✦</span> <b>MUMBAIYA STYLE</b></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Mahakal Vadapav home">
+      <span class="brand-mark">ॐ</span>
+      <span><strong>महाकाल वड़ापाव</strong><small>MAHAKAL VADAPAV</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#about">Our Story</a><a href="#visit">Visit Us</a>
+    </nav>
+    <a class="nav-cta" href="#menu">Explore Menu <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-banner" src="assets/images/shop-banner.jpg" alt="Shri Mahakal Vadapav – Mumbaiya style shop banner">
+      <div class="hero-bottom">
+        <div><span class="eyebrow">THE REAL MUMBAIYA TASTE</span><h1>Big flavour.<br><em>Desi soul.</em></h1><p>Freshly made, full of flavour and served with Mahakal-style love.</p>
+          <a class="gold-button" href="#menu">Discover our menu <span>↓</span></a>
+        </div>
+        <div class="hero-stamp"><span>ॐ</span><b>हर हर<br>महादेव</b><small>GOOD FOOD • GOOD VIBES</small></div>
+      </div>
+      <div class="hero-ribbon"><span>🌶️</span> MUMBAIYA STYLE <i>✦</i> FRESH <i>✦</i> CRISPY <i>✦</i> HYGIENIC <span>🌿</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">WELCOME TO MAHAKAL</div>
+      <h2>A little spice.<br><span>A lot of happiness.</span></h2>
+      <p class="intro-copy">From the first bite to the last, enjoy the much-loved Mumbaiya street-food feeling. Fresh taste, satisfying portions and flavours that bring you back for more.</p>
+      <div class="feature-row">
+        <div class="feature"><span>🔥</span><b>Freshly prepared</b><small>Made to serve with flavour</small></div>
+        <div class="feature"><span>🌶️</span><b>Mumbaiya taste</b><small>A spicy street-food kick</small></div>
+        <div class="feature"><span>💛</span><b>Made with care</b><small>Good food, happy moments</small></div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-wrap">
+        <div class="menu-heading"><div><div class="section-kicker">GOOD FOOD STARTS HERE</div><h2>Our <span>favourites</span></h2><p>Take a look at the menu and find your next favourite.</p></div><div class="menu-seal">MAHAKAL<br><b>MENU</b><span>✦ ✦ ✦</span></div></div>
+        <div class="menu-tools"><div class="filters" id="filters" aria-label="Menu categories"></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Find your favourite..." aria-label="Search menu"></label></div>
+        <div class="product-grid" id="product-grid"></div>
+        <p class="menu-note">Prices are displayed in Indian Rupees (₹). Items and availability may vary.</p>
+      </div>
+    </section>
+
+    <section class="visit-section section-wrap" id="visit">
+      <div class="visit-card"><div class="visit-copy"><div class="section-kicker">COME SAY HELLO</div><h2>Your street-food<br><span>stop awaits.</span></h2><p>Drop by for the Mumbaiya taste you love. We look forward to serving you!</p><div class="visit-detail"><span>📍</span><div><b>Find our shop</b><small id="shop-address">Add your shop address in assets/js/site-config.js</small></div></div><div class="visit-detail"><span>🕒</span><div><b>Opening hours</b><small id="shop-hours">Add your opening hours in assets/js/site-config.js</small></div></div></div><div class="visit-art"><div class="art-sun"></div><div class="art-om">ॐ</div><div class="art-copy">हर हर<br>महादेव</div><div class="art-bottom">MAHAKAL VADAPAV</div></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer-brand">ॐ <b>श्री महाकाल वड़ापाव</b></div><p>Mumbaiya style • Fresh • Crispy • Hygienic</p><small>© <span id="year"></span> Mahakal Vadapav. All rights reserved.</small></footer>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
