@@ -1,21 +1,29 @@
-document.addEventListener("DOMContentLoaded",()=>{
-  const grid=document.getElementById("productGrid");
-  const filters=document.getElementById("filters");
-  const search=document.getElementById("searchInput");
-  let category="all";
-  const products=window.MAHAKAL_PRODUCTS||[];
-  function render(){
-    const term=(search.value||"").trim().toLowerCase();
-    const shown=products.filter(p=>(category==="all"||p.category===category)&&p.name.toLowerCase().includes(term));
-    grid.innerHTML=shown.length?shown.map(p=>`<article class="product-card"><div class="product-visual"><span class="food-emoji" aria-hidden="true">${p.icon}</span></div><div class="product-info"><h3>${p.name}</h3><p>${p.description}</p><div class="product-bottom"><strong class="price">₹${p.price}</strong><span class="category-label">${p.category==="vadapav"?"MAHAKAL FAVOURITE":"REFRESHING DRINK"}</span></div></div></article>`).join(""):`<p>No matching items found. Try another search.</p>`;
-  }
-  filters.addEventListener("click",e=>{const b=e.target.closest("button[data-filter]");if(!b)return;category=b.dataset.filter;filters.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));render();});
-  search.addEventListener("input",render);
-  const config=window.MAHAKAL_CONFIG||{};
-  const map=document.getElementById("mapLink");if(map&&config.mapUrl)map.href=config.mapUrl;
-  document.getElementById("year").textContent=new Date().getFullYear();
-  const toggle=document.getElementById("menuToggle"),nav=document.getElementById("nav");
-  toggle.addEventListener("click",()=>nav.classList.toggle("open"));
-  nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
-  render();
-});
+(() => {
+ const toggle=document.querySelector('.menu-toggle');
+ const nav=document.querySelector('.nav');
+ toggle.addEventListener('click',()=>{
+   const open=nav.classList.toggle('open');
+   toggle.setAttribute('aria-expanded',String(open));
+   toggle.textContent=open?'✕':'☰';
+ });
+ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+   nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰';
+ }));
+ const items=document.querySelectorAll('.reveal');
+ if('IntersectionObserver' in window){
+   const observer=new IntersectionObserver(entries=>{
+     entries.forEach(entry=>{
+       if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}
+     });
+   },{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+   items.forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';observer.observe(el);});
+ }else{items.forEach(el=>el.classList.add('visible'));}
+ const topBtn=document.querySelector('.to-top');
+ window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>500),{passive:true});
+ topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+ document.getElementById('year').textContent=new Date().getFullYear();
+ // Graceful fallback if a retailer's image blocks hotlinking.
+ document.querySelectorAll('.drink-photo img').forEach(img=>{
+   img.addEventListener('error',()=>{img.style.opacity='.18';img.alt='Campa product image unavailable';},{once:true});
+ });
+})();
