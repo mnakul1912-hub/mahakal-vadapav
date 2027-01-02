@@ -1,75 +1,376 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10251c">
-  <meta name="description" content="Mahakal Vadapav — fresh, flavourful Mumbai-style vadapav and Campa cold drinks at Undera.">
+  <meta name="description" content="Mahakal Vadapav — fresh Mumbai-style vadapav and Campa cold drinks at Undera.">
   <title>Mahakal Vadapav | Taste of Mumbai</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    /* Original shop banner */
+    .hero-art.shop-banner {
+      width: 100%;
+      max-width: 620px;
+      height: auto;
+      min-height: 0;
+      padding: 0;
+      background: transparent;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 25px 65px rgba(0,0,0,.35);
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-art.shop-banner img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      border-radius: 22px;
+    }
+
+    .brand-mark img {
+      width: 42px;
+      height: 42px;
+      object-fit: contain;
+    }
+
+    .food-photo {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+      border-radius: 14px;
+    }
+
+    .food-card {
+      overflow: hidden;
+    }
+
+    .food-image-wrap {
+      position: relative;
+      overflow: hidden;
+      border-radius: 14px;
+    }
+
+    .food-image-wrap img {
+      transition: transform .5s ease;
+    }
+
+    .food-card:hover .food-image-wrap img {
+      transform: scale(1.06);
+    }
+
+    @media (max-width: 768px) {
+      .hero-art.shop-banner {
+        max-width: 100%;
+        margin: 25px auto;
+      }
+
+      .food-photo {
+        height: 190px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <div class="topline"><span>✦</span> FRESHLY MADE • FULL OF FLAVOUR <span>✦</span></div>
+
+  <div class="topline">
+    <span>✦</span> FRESHLY MADE • FULL OF FLAVOUR <span>✦</span>
+  </div>
+
   <header class="header">
     <a class="brand" href="#home" aria-label="Mahakal Vadapav home">
-      <span class="brand-mark">ॐ</span><span><b>MAHAKAL</b><small>VADAPAV</small></span>
+      <span class="brand-mark">
+        <img src="assets/images/mahakal-mark.svg" alt="Mahakal logo">
+      </span>
+      <span>
+        <b>MAHAKAL</b>
+        <small>VADAPAV</small>
+      </span>
     </a>
+
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
     <nav class="nav">
-      <a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#drinks">Cold Drinks</a><a href="#visit">Find Us</a>
+      <a href="#home">Home</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#drinks">Cold Drinks</a>
+      <a href="#visit">Find Us</a>
     </nav>
+
     <a class="nav-cta" href="#menu">Explore Menu <span>↗</span></a>
   </header>
 
   <main>
+
+    <!-- HERO SECTION WITH ORIGINAL SHOP BANNER -->
     <section class="hero" id="home">
       <div class="hero-pattern"></div>
+
       <div class="hero-copy">
         <div class="eyebrow"><span></span> THE STREET FOOD YOU LOVE</div>
+
         <h1>A little spice.<br><em>A lot of soul.</em></h1>
-        <p>Big Mumbaiya flavour, made fresh and served with love. Your favourite vadapav stop in Undera.</p>
-        <div class="hero-actions"><a class="primary-btn" href="#menu">Explore our menu <span>↗</span></a><a class="text-btn" href="#visit">Visit our shop ↓</a></div>
-        <div class="hero-note"><span class="note-star">✦</span><span><b>Freshly prepared</b><small>Every single day</small></span></div>
+
+        <p>
+          Big Mumbaiya flavour, made fresh and served with love.
+          Your favourite vadapav stop in Undera.
+        </p>
+
+        <div class="hero-actions">
+          <a class="primary-btn" href="#menu">Explore our menu <span>↗</span></a>
+          <a class="text-btn" href="#visit">Visit our shop ↓</a>
+        </div>
+
+        <div class="hero-note">
+          <span class="note-star">✦</span>
+          <span>
+            <b>Freshly prepared</b>
+            <small>Every single day</small>
+          </span>
+        </div>
       </div>
-      <div class="hero-art" aria-label="Mahakal Vadapav branding artwork">
-        <div class="sun-disc"></div><div class="hero-ring"></div>
-        <div class="hero-food">वड़ा<br><span>पाव</span></div>
-        <div class="hero-stamp">MADE<br>WITH<br>LOVE</div>
-        <div class="hero-caption">THE ORIGINAL<br>STREET FOOD CRAVING</div>
+
+      <div class="hero-art shop-banner">
+        <img
+          src="assets/images/shop-banner.jpg"
+          alt="Original Mahakal Vadapav shop banner"
+        >
       </div>
-      <div class="hero-bottom"><span>GOOD FOOD. GOOD MOOD.</span><span>SCROLL TO DISCOVER ↓</span></div>
+
+      <div class="hero-bottom">
+        <span>GOOD FOOD. GOOD MOOD.</span>
+        <span>SCROLL TO DISCOVER ↓</span>
+      </div>
     </section>
 
+    <!-- VADAPAV MENU -->
     <section class="section menu-section" id="menu">
-      <div class="section-head"><div><div class="eyebrow"><span></span> THE MAIN ATTRACTION</div><h2>Our <em>Vadapav</em> Menu</h2></div><p>Simple ingredients. Bold flavours.<br>Made to make your day better.</p></div>
+
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><span></span> THE MAIN ATTRACTION</div>
+          <h2>Our <em>Vadapav</em> Menu</h2>
+        </div>
+
+        <p>
+          Simple ingredients. Bold flavours.<br>
+          Made to make your day better.
+        </p>
+      </div>
+
       <div class="food-grid">
-        <article class="food-card"><div class="food-art food-one"><span>CLASSIC</span><div class="bun">●</div></div><div class="food-info"><div><h3>Classic Vada Pav</h3><p>The timeless Mumbai favourite.</p></div><b class="price">₹20</b></div></article>
-        <article class="food-card"><div class="food-art food-two"><span>BUTTERY GOOD</span><div class="bun">●</div></div><div class="food-info"><div><h3>Butter Vada Pav</h3><p>Classic taste, buttery finish.</p></div><b class="price">₹30</b></div></article>
-        <article class="food-card"><div class="food-art food-three"><span>CHEESY LOVE</span><div class="bun">●</div></div><div class="food-info"><div><h3>Cheese Vada Pav</h3><p>A delicious cheesy twist.</p></div><b class="price">₹40</b></div></article>
-        <article class="food-card"><div class="food-art food-four"><span>THE SPECIAL</span><div class="bun">●</div></div><div class="food-info"><div><h3>Cheese Butter Masala Vada Pav</h3><p>Loaded with irresistible flavour.</p></div><b class="price">₹50</b></div></article>
+
+        <article class="food-card">
+          <div class="food-image-wrap">
+            <img class="food-photo"
+              src="assets/images/products/Classic VAdapav"
+              alt="Classic Vada Pav"
+              loading="lazy">
+          </div>
+          <div class="food-info">
+            <div>
+              <h3>Classic Vada Pav</h3>
+              <p>The timeless Mumbai favourite.</p>
+            </div>
+            <b class="price">₹20</b>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-image-wrap">
+            <img class="food-photo"
+              src="assets/images/products/butter vadapav"
+              alt="Butter Vada Pav"
+              loading="lazy">
+          </div>
+          <div class="food-info">
+            <div>
+              <h3>Butter Vada Pav</h3>
+              <p>Classic taste, buttery finish.</p>
+            </div>
+            <b class="price">₹30</b>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-image-wrap">
+            <img class="food-photo"
+              src="assets/images/products/cheese vadapav"
+              alt="Cheese Vada Pav"
+              loading="lazy">
+          </div>
+          <div class="food-info">
+            <div>
+              <h3>Cheese Vada Pav</h3>
+              <p>A delicious cheesy twist.</p>
+            </div>
+            <b class="price">₹40</b>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-image-wrap">
+            <img class="food-photo"
+              src="assets/images/products/cheese butter masala vadapav"
+              alt="Cheese Butter Masala Vada Pav"
+              loading="lazy">
+          </div>
+          <div class="food-info">
+            <div>
+              <h3>Cheese Butter Masala Vada Pav</h3>
+              <p>Loaded with irresistible flavour.</p>
+            </div>
+            <b class="price">₹50</b>
+          </div>
+        </article>
+
       </div>
     </section>
 
+    <!-- CAMPA COLD DRINKS -->
     <section class="drinks-section" id="drinks">
-      <div class="section-head"><div><div class="eyebrow light"><span></span> THE PERFECT REFRESHMENT</div><h2>Chill with <em>Campa</em></h2></div><p>Pair your favourite vadapav<br>with a chilled Campa.</p></div>
-      <div class="drink-grid">
-        <article class="drink-card"><div class="drink-image"><img src="assets/images/drinks/campa-cola.webp" alt="Campa Cola bottle"></div><div class="drink-details"><h3>Campa Cola</h3><p>Classic cola refreshment</p><div class="sizes"><span>₹10</span><span>₹20</span></div></div></article>
-        <article class="drink-card"><div class="drink-image"><img src="assets/images/drinks/campa-lemon.webp" alt="Campa Lemon bottle"></div><div class="drink-details"><h3>Campa Lemon</h3><p>A zesty lemon lift</p><div class="sizes"><span>₹10</span><span>₹20</span></div></div></article>
-        <article class="drink-card"><div class="drink-image"><img src="assets/images/drinks/campa-orange.webp" alt="Campa Orange bottle"></div><div class="drink-details"><h3>Campa Orange</h3><p>Bright orange flavour</p><div class="sizes"><span>₹10</span><span>₹20</span></div></div></article>
-        <article class="drink-card"><div class="drink-image"><img src="assets/images/drinks/campa-jeera.webp" alt="Campa Jeera Up bottle"></div><div class="drink-details"><h3>Campa Jeera Up</h3><p>Masala jeera refreshment</p><div class="sizes"><span>₹10</span></div></div></article>
+
+      <div class="section-head">
+        <div>
+          <div class="eyebrow light"><span></span> THE PERFECT REFRESHMENT</div>
+          <h2>Chill with <em>Campa</em></h2>
+        </div>
+
+        <p>
+          Pair your favourite vadapav<br>
+          with a chilled Campa.
+        </p>
       </div>
+
+      <div class="drink-grid">
+
+        <article class="drink-card">
+          <div class="drink-image">
+            <img src="assets/images/drinks/campa-cola.webp" alt="Campa Cola bottle" loading="lazy">
+          </div>
+          <div class="drink-details">
+            <h3>Campa Cola</h3>
+            <p>Classic cola refreshment</p>
+            <div class="sizes"><span>₹10</span><span>₹20</span></div>
+          </div>
+        </article>
+
+        <article class="drink-card">
+          <div class="drink-image">
+            <img src="assets/images/drinks/campa-lemon.webp" alt="Campa Lemon bottle" loading="lazy">
+          </div>
+          <div class="drink-details">
+            <h3>Campa Lemon</h3>
+            <p>A zesty lemon lift</p>
+            <div class="sizes"><span>₹10</span><span>₹20</span></div>
+          </div>
+        </article>
+
+        <article class="drink-card">
+          <div class="drink-image">
+            <img src="assets/images/drinks/campa-orange.webp" alt="Campa Orange bottle" loading="lazy">
+          </div>
+          <div class="drink-details">
+            <h3>Campa Orange</h3>
+            <p>Bright orange flavour</p>
+            <div class="sizes"><span>₹10</span><span>₹20</span></div>
+          </div>
+        </article>
+
+        <article class="drink-card">
+          <div class="drink-image">
+            <img src="assets/images/drinks/campa-jeera.webp" alt="Campa Jeera Up bottle" loading="lazy">
+          </div>
+          <div class="drink-details">
+            <h3>Campa Jeera Up</h3>
+            <p>Masala jeera refreshment</p>
+            <div class="sizes"><span>₹10</span></div>
+          </div>
+        </article>
+
+      </div>
+
       <p class="price-note">Available bottle sizes and prices as displayed in store.</p>
     </section>
 
+    <!-- SHOP LOCATION -->
     <section class="visit-section" id="visit">
-      <div class="visit-copy"><div class="eyebrow"><span></span> COME SAY HELLO</div><h2>Your next<br><em>favourite bite</em><br>is waiting.</h2><p>Drop by for a fresh, flavour-packed vadapav and a chilled drink.</p><a class="primary-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=G-21%2C%20Westgate%20Signature%2C%20Undera">Get directions ↗</a></div>
-      <div class="visit-card"><div class="pin">⌖</div><div class="visit-label">FIND OUR SHOP</div><h3>Mahakal Vadapav</h3><p>G-21, Westgate Signature,<br>Undera</p><div class="visit-divider"></div><div class="visit-label">OPEN EVERY DAY</div><h3 class="hours">10:00 AM <span>to</span> 10:00 PM</h3><div class="open-pill"><i></i> OPEN DAILY</div></div>
+
+      <div class="visit-copy">
+        <div class="eyebrow"><span></span> COME SAY HELLO</div>
+
+        <h2>
+          Your next<br>
+          <em>favourite bite</em><br>
+          is waiting.
+        </h2>
+
+        <p>
+          Drop by for a fresh, flavour-packed vadapav
+          and a chilled drink.
+        </p>
+
+        <a class="primary-btn"
+          target="_blank"
+          rel="noopener"
+          href="https://www.google.com/maps/search/?api=1&query=G-21%2C%20Westgate%20Signature%2C%20Undera">
+          Get directions ↗
+        </a>
+      </div>
+
+      <div class="visit-card">
+        <div class="pin">⌖</div>
+        <div class="visit-label">FIND OUR SHOP</div>
+
+        <h3>Mahakal Vadapav</h3>
+
+        <p>
+          G-21, Westgate Signature,<br>
+          Undera
+        </p>
+
+        <div class="visit-divider"></div>
+
+        <div class="visit-label">OPEN EVERY DAY</div>
+
+        <h3 class="hours">10:00 AM <span>to</span> 10:00 PM</h3>
+
+        <div class="open-pill"><i></i> OPEN DAILY</div>
+      </div>
+
     </section>
+
   </main>
-  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">ॐ</span><span><b>MAHAKAL</b><small>VADAPAV</small></span></a><span>Made with flavour in Undera. © 2027 Mahakal Vadapav.</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <footer>
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-mark">
+        <img src="assets/images/mahakal-mark.svg" alt="Mahakal logo">
+      </span>
+      <span>
+        <b>MAHAKAL</b>
+        <small>VADAPAV</small>
+      </span>
+    </a>
+
+    <span>Made with flavour in Undera. © 2027 Mahakal Vadapav.</span>
+
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
   <script src="assets/js/app.js"></script>
+
 </body>
 </html>
