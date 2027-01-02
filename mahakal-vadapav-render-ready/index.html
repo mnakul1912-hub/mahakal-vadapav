@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251d">
+  <meta name="description" content="Mahakal Vadapav — fresh, delicious vadapav and refreshing drinks.">
+  <title>Mahakal Vadapav | Fresh & Delicious</title>
+  <link rel="icon" href="assets/images/mahakal-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/products.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <div class="announcement">HOT • FRESH • FULL OF FLAVOUR <span>✦</span> MADE WITH LOVE</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Mahakal Vadapav home">
+      <img src="assets/images/mahakal-mark.svg" alt="">
+      <span><strong>MAHAKAL</strong><small>VADAPAV</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#about">Our Story</a><a href="#visit">Visit Us</a>
+    </nav>
+    <a class="header-cta" href="#menu">Explore Menu <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> THE REAL TASTE OF STREET FOOD</div>
+        <h1>A little spice.<br><em>A lot of</em> happiness.</h1>
+        <p>Big flavours, crispy bites and the kind of vadapav that makes every day better.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#menu">Discover our menu <span>→</span></a><a class="text-link" href="#about">Our story <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-star">✦</span><span><b>Freshly prepared</b><small>Served with a smile, every time.</small></span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a delicious vadapav">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="food-stamp">100%<small>FLAVOUR</small></div>
+        <div class="plate"><div class="pav pav-top"></div><div class="vada"></div><div class="pav pav-bottom"></div><div class="chutney"></div></div>
+        <div class="floating-leaf leaf-one">✦</div><div class="floating-leaf leaf-two">✧</div>
+        <div class="art-caption"><span>THE</span><b>MAHAKAL</b><span>SPECIAL</span></div>
+      </div>
+      <div class="hero-bottom"><span>GOOD FOOD. GOOD MOOD.</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Our promise"><div>FRESHLY MADE <b>✦</b> BOLD FLAVOURS <b>✦</b> PURE HAPPINESS <b>✦</b> STREET FOOD LOVE <b>✦</b> FRESHLY MADE <b>✦</b> BOLD FLAVOURS <b>✦</b></div></section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div><div class="eyebrow dark"><i></i> SOMETHING FOR EVERY CRAVING</div><h2>Our <em>menu</em></h2></div>
+        <p>Simple ingredients. Irresistible taste.<br>Find your next favourite bite.</p>
+      </div>
+      <div class="menu-tools"><div class="filters" id="filters"><button class="filter active" data-filter="all">All items</button><button class="filter" data-filter="vadapav">Vadapav</button><button class="filter" data-filter="drinks">Drinks</button></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Find your favourite..." aria-label="Search menu"></label></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="menu-footnote">Prices are subject to change. Please confirm at the counter.</p>
+    </section>
+
+    <section class="story-section" id="about">
+      <div class="story-art"><div class="story-circle"><span>MAHAKAL</span><b>✦</b><small>THE STREET FOOD FEELING</small></div><div class="story-tag">MADE FRESH<br>WITH LOVE</div></div>
+      <div class="story-copy"><div class="eyebrow"><i></i> MORE THAN JUST A BITE</div><h2>Good food brings<br>people <em>together.</em></h2><p>At Mahakal Vadapav, we believe the best moments are often the simplest — a warm pav, a crispy vada, your favourite chutneys and great company.</p><p>Drop by, grab a bite and make your day a little more delicious.</p><a class="btn btn-outline" href="#visit">Come say hello <span>↗</span></a></div>
+    </section>
+
+    <section class="visit-section section-pad" id="visit">
+      <div class="visit-card"><div><div class="eyebrow"><i></i> YOUR NEXT FOOD STOP</div><h2>Cravings?<br><em>We got you.</em></h2><p>Visit Mahakal Vadapav and enjoy your street-food favourites, freshly prepared.</p></div><div class="visit-details"><div><span>FIND US</span><b>Mahakal Vadapav</b><small>Add your shop address in assets/js/site-config.js</small></div><div><span>OPENING HOURS</span><b>Update shop timings</b><small>Edit assets/js/site-config.js</small></div><a class="btn btn-gold" id="mapLink" href="#" target="_blank" rel="noopener">Get directions ↗</a></div></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><img src="assets/images/mahakal-mark.svg" alt=""><span><strong>MAHAKAL</strong><small>VADAPAV</small></span></a><span>Made for food lovers. <b>✦</b> © <span id="year"></span> Mahakal Vadapav</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
