@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -15,18 +14,34 @@
   <link rel="stylesheet" href="assets/css/style.css">
 
   <style>
-    /* Original shop banner */
+    /* HERO LAYOUT */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      align-items: center;
+      gap: 45px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 2;
+    }
+
     .hero-art.shop-banner {
+      display: block;
+      position: relative;
       width: 100%;
-      max-width: 620px;
+      max-width: 650px;
       height: auto;
       min-height: 0;
       padding: 0;
+      margin: 0;
       background: transparent;
-      border-radius: 22px;
+      border-radius: 18px;
       overflow: hidden;
-      box-shadow: 0 25px 65px rgba(0,0,0,.35);
-      position: relative;
+      box-shadow: 0 20px 55px rgba(0,0,0,.3);
       z-index: 2;
     }
 
@@ -34,49 +49,94 @@
       display: block;
       width: 100%;
       height: auto;
+      max-height: 460px;
       object-fit: contain;
-      border-radius: 22px;
+      border-radius: 18px;
     }
 
+    .hero-bottom {
+      grid-column: 1 / -1;
+      width: 100%;
+    }
+
+    .hero-pattern {
+      pointer-events: none;
+    }
+
+    /* LOGO */
     .brand-mark img {
       width: 42px;
       height: 42px;
       object-fit: contain;
     }
 
-    .food-photo {
-      width: 100%;
-      height: 230px;
-      object-fit: cover;
-      display: block;
-      border-radius: 14px;
-    }
-
+    /* REAL VADAPAV PHOTOS */
     .food-card {
       overflow: hidden;
     }
 
     .food-image-wrap {
-      position: relative;
+      width: 100%;
+      height: 240px;
       overflow: hidden;
       border-radius: 14px;
+      background: #eee9df;
     }
 
     .food-image-wrap img {
-      transition: transform .5s ease;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .45s ease;
     }
 
     .food-card:hover .food-image-wrap img {
       transform: scale(1.06);
     }
 
-    @media (max-width: 768px) {
-      .hero-art.shop-banner {
-        max-width: 100%;
-        margin: 25px auto;
+    /* DRINK PHOTOS */
+    .drink-image img {
+      max-width: 100%;
+      height: 190px;
+      object-fit: contain;
+    }
+
+    @media(max-width: 850px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 25px;
       }
 
-      .food-photo {
+      .hero-art.shop-banner {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .hero-art.shop-banner img {
+        max-height: 380px;
+      }
+
+      .hero-bottom {
+        grid-column: 1;
+      }
+
+      .food-image-wrap {
+        height: 210px;
+      }
+    }
+
+    @media(max-width: 480px) {
+      .hero {
+        gap: 20px;
+      }
+
+      .hero-art.shop-banner img {
+        max-height: none;
+      }
+
+      .food-image-wrap {
         height: 190px;
       }
     }
@@ -92,12 +152,9 @@
   <header class="header">
     <a class="brand" href="#home" aria-label="Mahakal Vadapav home">
       <span class="brand-mark">
-        <img src="assets/images/mahakal-mark.svg" alt="Mahakal logo">
+        <img src="assets/images/mahakal-mark.svg" alt="Mahakal">
       </span>
-      <span>
-        <b>MAHAKAL</b>
-        <small>VADAPAV</small>
-      </span>
+      <span><b>MAHAKAL</b><small>VADAPAV</small></span>
     </a>
 
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
@@ -114,8 +171,9 @@
 
   <main>
 
-    <!-- HERO SECTION WITH ORIGINAL SHOP BANNER -->
+    <!-- HERO -->
     <section class="hero" id="home">
+
       <div class="hero-pattern"></div>
 
       <div class="hero-copy">
@@ -135,24 +193,20 @@
 
         <div class="hero-note">
           <span class="note-star">✦</span>
-          <span>
-            <b>Freshly prepared</b>
-            <small>Every single day</small>
-          </span>
+          <span><b>Freshly prepared</b><small>Every single day</small></span>
         </div>
       </div>
 
       <div class="hero-art shop-banner">
-        <img
-          src="assets/images/shop-banner.jpg"
-          alt="Original Mahakal Vadapav shop banner"
-        >
+        <img src="assets/images/shop-banner.jpg"
+             alt="Original Mahakal Vadapav shop banner">
       </div>
 
       <div class="hero-bottom">
         <span>GOOD FOOD. GOOD MOOD.</span>
         <span>SCROLL TO DISCOVER ↓</span>
       </div>
+
     </section>
 
     <!-- VADAPAV MENU -->
@@ -163,21 +217,15 @@
           <div class="eyebrow"><span></span> THE MAIN ATTRACTION</div>
           <h2>Our <em>Vadapav</em> Menu</h2>
         </div>
-
-        <p>
-          Simple ingredients. Bold flavours.<br>
-          Made to make your day better.
-        </p>
+        <p>Simple ingredients. Bold flavours.<br>Made to make your day better.</p>
       </div>
 
       <div class="food-grid">
 
         <article class="food-card">
           <div class="food-image-wrap">
-            <img class="food-photo"
-              src="assets/images/products/Classic VAdapav"
-              alt="Classic Vada Pav"
-              loading="lazy">
+            <img src="assets/images/products/classic-vadapav.jpg"
+                 alt="Classic Vada Pav" loading="lazy">
           </div>
           <div class="food-info">
             <div>
@@ -190,10 +238,8 @@
 
         <article class="food-card">
           <div class="food-image-wrap">
-            <img class="food-photo"
-              src="assets/images/products/butter vadapav"
-              alt="Butter Vada Pav"
-              loading="lazy">
+            <img src="assets/images/products/butter-vadapav.jpg"
+                 alt="Butter Vada Pav" loading="lazy">
           </div>
           <div class="food-info">
             <div>
@@ -206,10 +252,8 @@
 
         <article class="food-card">
           <div class="food-image-wrap">
-            <img class="food-photo"
-              src="assets/images/products/cheese vadapav"
-              alt="Cheese Vada Pav"
-              loading="lazy">
+            <img src="assets/images/products/cheese-vadapav.jpg"
+                 alt="Cheese Vada Pav" loading="lazy">
           </div>
           <div class="food-info">
             <div>
@@ -222,10 +266,8 @@
 
         <article class="food-card">
           <div class="food-image-wrap">
-            <img class="food-photo"
-              src="assets/images/products/cheese butter masala vadapav"
-              alt="Cheese Butter Masala Vada Pav"
-              loading="lazy">
+            <img src="assets/images/products/cheese-butter-masala-vadapav.jpg"
+                 alt="Cheese Butter Masala Vada Pav" loading="lazy">
           </div>
           <div class="food-info">
             <div>
@@ -239,7 +281,7 @@
       </div>
     </section>
 
-    <!-- CAMPA COLD DRINKS -->
+    <!-- CAMPA DRINKS -->
     <section class="drinks-section" id="drinks">
 
       <div class="section-head">
@@ -247,11 +289,7 @@
           <div class="eyebrow light"><span></span> THE PERFECT REFRESHMENT</div>
           <h2>Chill with <em>Campa</em></h2>
         </div>
-
-        <p>
-          Pair your favourite vadapav<br>
-          with a chilled Campa.
-        </p>
+        <p>Pair your favourite vadapav<br>with a chilled Campa.</p>
       </div>
 
       <div class="drink-grid">
@@ -305,27 +343,20 @@
       <p class="price-note">Available bottle sizes and prices as displayed in store.</p>
     </section>
 
-    <!-- SHOP LOCATION -->
+    <!-- LOCATION -->
     <section class="visit-section" id="visit">
 
       <div class="visit-copy">
         <div class="eyebrow"><span></span> COME SAY HELLO</div>
 
-        <h2>
-          Your next<br>
-          <em>favourite bite</em><br>
-          is waiting.
-        </h2>
+        <h2>Your next<br><em>favourite bite</em><br>is waiting.</h2>
 
-        <p>
-          Drop by for a fresh, flavour-packed vadapav
-          and a chilled drink.
-        </p>
+        <p>Drop by for a fresh, flavour-packed vadapav and a chilled drink.</p>
 
         <a class="primary-btn"
-          target="_blank"
-          rel="noopener"
-          href="https://www.google.com/maps/search/?api=1&query=G-21%2C%20Westgate%20Signature%2C%20Undera">
+           target="_blank"
+           rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=G-21%2C%20Westgate%20Signature%2C%20Undera">
           Get directions ↗
         </a>
       </div>
@@ -333,20 +364,11 @@
       <div class="visit-card">
         <div class="pin">⌖</div>
         <div class="visit-label">FIND OUR SHOP</div>
-
         <h3>Mahakal Vadapav</h3>
-
-        <p>
-          G-21, Westgate Signature,<br>
-          Undera
-        </p>
-
+        <p>G-21, Westgate Signature,<br>Undera</p>
         <div class="visit-divider"></div>
-
         <div class="visit-label">OPEN EVERY DAY</div>
-
         <h3 class="hours">10:00 AM <span>to</span> 10:00 PM</h3>
-
         <div class="open-pill"><i></i> OPEN DAILY</div>
       </div>
 
@@ -357,16 +379,12 @@
   <footer>
     <a class="brand footer-brand" href="#home">
       <span class="brand-mark">
-        <img src="assets/images/mahakal-mark.svg" alt="Mahakal logo">
+        <img src="assets/images/mahakal-mark.svg" alt="Mahakal">
       </span>
-      <span>
-        <b>MAHAKAL</b>
-        <small>VADAPAV</small>
-      </span>
+      <span><b>MAHAKAL</b><small>VADAPAV</small></span>
     </a>
 
     <span>Made with flavour in Undera. © 2027 Mahakal Vadapav.</span>
-
     <a href="#home">BACK TO TOP ↑</a>
   </footer>
 
@@ -374,3 +392,4 @@
 
 </body>
 </html>
+
