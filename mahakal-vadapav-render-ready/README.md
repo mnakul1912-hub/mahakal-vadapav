@@ -43,3 +43,12 @@ Image source references used for Campa bottle visuals:
 - Campa Jeera Up: LNR Mills / QuickSell product image
 
 Food photographs in `assets/images/products/` are original generated illustrative food photography, not photographs claimed to be from the shop.
+
+
+## Shop location and timings
+- Address: G-21, Westgate Signature, Undera, Gujarat
+- Hours: Every day, 10:00 AM to 10:00 PM
+- The website includes a Google Maps directions link.
+
+## Campa product photos
+The four Campa bottle photos are loaded from external image-hosting/product catalogue URLs. An internet connection is required for these photos; third-party hosts may change or block direct image access. The Vadapav photos and shop banner are included locally in this ZIP.
